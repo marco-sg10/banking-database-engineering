@@ -45,31 +45,6 @@ The system consists of 10 main entities:
 
 ### Entity-Relationship Diagram
 
-```mermaid
-erDiagram
-    CLIENTE ||--|{ CUENTA : "tiene (1:N)"
-    CLIENTE ||--|{ PRESTAMO : "solicita (1:N)"
-    CUENTA ||--|{ TARJETA : "asocia (1:N)"
-    CUENTA ||--|{ TRANSACCION : "registra (1:N)"
-    CUENTA ||--|{ TRANSFERENCIA : "envía (1:N)"
-    PRESTAMO ||--|{ PAGO_PRESTAMO : "genera (1:N)"
-    PRESTAMO ||--|{ DESEMBOLSO_PRESTAMO : "entrega (1:N)"
-    TRANSACCION ||--|| DEPOSITO : "es (1:1)"
-    TRANSACCION ||--|| RETIRO : "es (1:1)"
-    TRANSACCION ||--|| TRANSFERENCIA : "es (1:1)"
-    TRANSACCION ||--|| PAGO_PRESTAMO : "es (1:1)"
-    TRANSACCION ||--|| DESEMBOLSO_PRESTAMO : "es (1:1)"
-```
-
-
-
-## Relational Model
-
-The database follows Third Normal Form (3NF), ensuring:
-
-- **1NF**: All attributes contain atomic values
-- **2NF**: No partial dependencies on composite keys
-- **3NF**: No transitive dependencies
 
 ```mermaid
 erDiagram
@@ -169,6 +144,16 @@ erDiagram
         bigint prestamo_id FK
     }
 ```
+
+
+## Relational Model
+
+The database follows Third Normal Form (3NF), ensuring:
+
+- **1NF**: All attributes contain atomic values
+- **2NF**: No partial dependencies on composite keys
+- **3NF**: No transitive dependencies
+
 
 ### Schema Overview
 
