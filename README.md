@@ -61,7 +61,7 @@ erDiagram
     TRANSACCION ||--|| DESEMBOLSO_PRESTAMO : "es (1:1)"
 ```
 
-![Entity-Relationship Diagram](images/hito1_-03.png)
+
 
 ## Relational Model
 
