@@ -1,0 +1,81 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# PostgreSQL
+*.sqlc
+*.sql~
+*.dump
+
+# Data files (generated)
+*.csv
+data/*.csv
+benchmarks/*.csv
+
+# Original PDFs (contain personal information)
+*.pdf
+Hito*.pdf
+
+# Text conversions of PDFs (temporary)
+Hito*.txt
+
+# Images (extracted from PDFs - may contain personal info)
+# Keeping only ER diagram and result images for portfolio evidence
+images/hito1_-01.png
+images/hito1_-02.png
+images/hito1_-04.png
+images/hito1_-05.png
+images/hito1_-06.png
+images/hito1_-07.png
+images/hito1_-08.png
+images/hito1_-09.png
+images/hito1_-10.png
+images/hito1_-11.png
+images/hito1_-12.png
+# Exclude all hito2 images except the ones used in README
+images/hito2_-01.png
+images/hito2_-02.png
+images/hito2_-03.png
+images/hito2_-04.png
+images/hito2_-05.png
+images/hito2_-06.png
+images/hito2_-07.png
+images/hito2_-08.png
+images/hito2_-09.png
+images/hito2_-10.png
+images/hito2_-11.png
+images/hito2_-16.png
+images/hito2_-19.png
+images/hito2_-20.png
+images/hito2_-21.png
+images/hito2_-22.png
+images/hito2_-23.png
+images/hito2_-24.png
+images/hito2_-25.png
+images/hito2_-26.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
